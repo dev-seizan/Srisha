@@ -54,6 +54,8 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 16px}
     <form id="checkForm">
       <label for="identifier">Email address or username</label>
       <input id="identifier" name="identifier" type="text" maxlength="254" autocomplete="off" placeholder="Enter email address or username" required>
+      <label for="demoPassword">Password <span style="font-weight:400;color:#5c6876;font-size:12px">(demo only — do not enter a real password)</span></label>
+      <input id="demoPassword" name="demoPassword" type="password" autocomplete="off" placeholder="Enter a dummy password for the demo">
       <button class="primary" type="submit">View security steps</button>
     </form>
     <div class="result" id="result" aria-live="polite">
